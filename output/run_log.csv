@@ -1,0 +1,2 @@
+run_id,run_ts_utc,as_of_date,engine_version,amount_tolerance,ledger_sha256,statement_sha256,ledger_rows,statement_rows,matched_ledger,break_count,controls_passed,controls_total
+RUN-20261201-7d694ac8,2026-12-12 02:20:49,2026-12-01,1.0.0,0.01,da360b9dd9f3c4e8c5697d6033ef4400b282f7449bd0c84778058e7ed4623601,79123b9bdd4fa2c677767d194f2f0690be743bf402bf4525f08ae8d65ae267b6,25091,24914,23671,1578,16,16

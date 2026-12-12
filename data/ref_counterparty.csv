@@ -1,0 +1,13 @@
+counterparty_id,counterparty_name,region,currency
+CP01,Northbridge Trust,AMER,USD
+CP02,Calloway National,AMER,USD
+CP03,Rhinehaus Kreditbank,EMEA,EUR
+CP04,Banque Montclair,EMEA,EUR
+CP05,Thamesgate Bank,EMEA,GBP
+CP06,Al Noor Commercial,EMEA,AED
+CP07,Ostrava Handelsbank,EMEA,EUR
+CP08,Sahyadri Co-operative,APAC,INR
+CP09,Lion City Merchant,APAC,SGD
+CP10,Kiso Valley Bank,APAC,JPY
+CP11,Coral Strait Bank,APAC,SGD
+CP12,Deccan Mercantile,APAC,INR
